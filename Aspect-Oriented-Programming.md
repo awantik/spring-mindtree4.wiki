@@ -1,5 +1,5 @@
 # Introduction
-Enterprise applications like finance products, hosting products etc consist of two parts - business part of it & the other is support part of it like logging, transaction, security etc. The support part is required in all modules. Solution before AOP came, create an instance of logging in business class. 
+Enterprise applications like finance products, hosting products etc. consist of two parts - business part of it & the other is support part of it like logging, transaction, security etc. The support part is required in all modules. Solution before AOP came, create an instance of logging in business class. 
 * Pollute the business logic.
 * Make maintenance difficult with growing complexity.
 
@@ -45,3 +45,38 @@ This annotations makes the class capable of creating AspectJ Objects
 
 ###@Aspect
 This class that will be used cross-cutting to many business classes. This can be security, logging etc. 
+
+## Jargon Alert
+
+### Aspect
+Classes of Cross-cutting concerns such as transaction management etc.
+
+### Join Point
+Specific point in the application such as method execution, exception handling etc.
+
+### Advice
+Actions taken at a particular join point.
+
+### Pointcut
+Criteria if matched, Advice is executed at join point
+
+### Target Object
+These are the objects on which advises are applied. As discussed - Business Classes
+
+### AOP Proxy
+The proxy object which holds both aspect bean & business bean
+
+### Weaving/Wiring
+Linking aspects with Objects
+
+## AOP Advice Types
+
+### @Before
+These advises executes before the execution of join point methods 
+
+### @After
+These advises executes after the execution of join point methods
+
+### @Around
+Most powerful & useful one. This advise surrounds the join point method. You can have a piece of code getting executed before join point function & a piece of code getting executed after.
+
