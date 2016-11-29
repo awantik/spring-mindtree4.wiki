@@ -26,18 +26,30 @@ When application is loaded, spring container is created. And, all the beans ment
 
 * You can have scope as prototype. What this does is - whenever you do a getBean an object is created. So, no object is created during init in case scope of bean is 'prototype'. Every time we call getBean, an object is created. 
 
+## Dependency Injection
 
 ShoeShowRoom is dependent on Shoe. And, Shoe object creation/maintenance is now responsibility of ShoeShowRoom.
+
 'ShoeShowRoom ssr = new ShoeShowRoom();
  ssr.s1 = new Bata();'
-  
-What spring offers is - objects created by spring framework. And, does wiring among beans.  
+
+### Consequences are as follows
+* Any changes in Bata will incur changes in ShoeShowRoom
+* This behavior is exhibited because of tightly coupled classes.  
+* Maintenance gets difficult as the complexity of software increases
+* Loosely Coupled Software - Object creation is responsibility of framework. Framework wires ( connects ) them & resolves the dependency.
+    
+What spring offers is - objects created by spring framework. And, does wiring among beans.It makes software loosely coupled.  
  
 ## @Autowired
 This tells spring framework to wire/connect beans. Wiring beans means - associating two objects, one dependent on another.
-Two types of Autowiring -
-* By Type - If no confusion (one bean of one type), connects dependent beans
-* By Name - 
+Two types of Auto-wiring -
+* By Type - Finding beans of the type required and connecting them. If more than one bean can satisfy the requirement, it will lead to confusion for spring framework & crash. This can be achieved using @Autowired & Constructors 
+* By Name - Each bean created by spring container can be named. In Auto-wiring you may provide the information to which bean will be dependency be connected. This can be achieved using @Qualifier and Setter-Getters 
 
- 
+## @Qualifier
+* This provides name to the bean. Used along with @Autowired.
+
+
+  
  
