@@ -6,6 +6,14 @@ The class having this annotation is capable of providing bean creation functiona
 ### @Bean
 The function above which this annotation is present is called by Spring to create beans.
 
+### @Resource
+This takes a name as an argument which will be interpreted as the bean name.
+`@Resource(name="xyz")`
+`public void setFuncObj(Obj a){`
+   `this.obj = a;`
+`}` 
+
+
 Spring provides 'ApplicationContext', which is the interface using which driver can ask spring to provide beans.This interface is provided in spring-context.jar.
 
 There are 5 implementations of Application Context
