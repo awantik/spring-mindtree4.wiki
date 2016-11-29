@@ -7,7 +7,7 @@ The class having this annotation is capable of providing bean creation functiona
 The function above which this annotation is present is called by Spring to create beans.
 
 ### @Resource
-This takes a name as an argument which will be interpreted as the bean name.
+This takes a name as an argument which will be interpreted as the bean name. In case no name is provided, field name or name is derived from setter function.
 `@Resource(name="xyz")`
 `public void setFuncObj(Obj a){`
    `this.obj = a;`
