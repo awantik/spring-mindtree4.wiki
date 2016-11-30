@@ -83,21 +83,29 @@ The data storage & ORM
   4. Max size of upload file
   5. Tell Spring that you are doing annotation based SpringMVC
      
-      
-
-
-
-
-
-
 ##Flow in Spring MVC
 1. DispatcherServler(DS) receives Http Request.
-2. DS finds right controller for processing the request
+2. DS finds right controller for processing the request using the @RequestMapping
 3. Controller renders the data to the view using InternalViewSolver
 4. View is presented to the user.
 
+##Annotations
+###@Controller
+A class annotated with this is capable of processing http request. 
 
+###@RequestMapping
+Maps a particular request to class or maps a request to function.
 
+###ModelAndView
+Controller class functions can return ModelAndView objects, these objects are capable of holding model information & view name.
 
+When Spring boots up, it creates beans of all classes annotated with @Controller
+
+###@RequestParam
+URL parameters are received with this.
+
+Mapping from view name to view is done by InternalViewResolver based on the configuration of DispatcherServlet 
+ 
+ 
  
   
