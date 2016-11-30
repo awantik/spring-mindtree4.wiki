@@ -75,7 +75,15 @@ The data storage & ORM
 		`<url-pattern>/</url-pattern>`
 	`</servlet-mapping>`
 
-    
+* DispatcherServlet Configuration File
+  1. To enable Dispatcher Servlet to find controllers add this
+     <context:component-scan base-package="com.skillspeed" />
+  2. Enable InternalViewResolver so that DispatcherServlet can find views.
+  3. Integrate Static Resources like images/css/js etc.
+  4. Max size of upload file
+  5. Tell Spring that you are doing annotation based SpringMVC
+     
+      
 
 
 
