@@ -13,6 +13,75 @@ They display the information received from controllers
 ###Models
 The data storage & ORM
 
+##Spring MVC Project Development
+
+###Steps
+* Create a Dynamic Web Project
+* Convert into maven project
+* Add the following dependencies in pom.xml
+
+`<dependency>`
+    `<groupId>org.springframework</groupId>`
+    `<artifactId>spring-webmvc</artifactId>`
+    `<version>4.3.2.RELEASE</version>`
+`</dependency>`
+  `<!-- https://mvnrepository.com/artifact/org.springframework/spring-beans -->`
+`<dependency>`
+    `<groupId>org.springframework</groupId>`
+    `<artifactId>spring-beans</artifactId>`
+    `<version>4.3.2.RELEASE</version>`
+`</dependency>`
+`<!-- https://mvnrepository.com/artifact/org.springframework/spring-context -->`
+`<dependency>`
+    `<groupId>org.springframework</groupId>`
+    `<artifactId>spring-context</artifactId>`
+    `<version>4.3.2.RELEASE</version>`
+`</dependency>`
+`<!-- https://mvnrepository.com/artifact/jstl/jstl -->`
+`<dependency>`
+    `<groupId>jstl</groupId>`
+    `<artifactId>jstl</artifactId>`
+    `<version>1.2</version>`
+`</dependency>`
+`<!-- Apache Commons FileUpload --> `
+`<dependency>`
+	`<groupId>commons-fileupload</groupId>`
+	`<artifactId>commons-fileupload</artifactId>`
+	`<version>1.3.1</version>`
+`</dependency>`
+`<!-- Apache Commons IO --> `
+`<dependency>`
+	`<groupId>commons-io</groupId>`
+	`<artifactId>commons-io</artifactId>`
+	`<version>2.4</version>`
+`</dependency>`
+
+* Do the following changes in web.xml
+  - Configure DispatcherServlet. The following things are needed to do this -
+    Create dispatcher servlet with name dispatcher.Dispatcher class is provided by Spring framework.
+    Provide configuration to dispatcher servlet. In XML everything is case sensitive
+       ` <servlet>`
+		`<servlet-name>dispatcher</servlet-name>`
+		`<servlet-class>org.springframework.web.servlet.DispatcherServlet</servlet-class>`
+		`<init-param>`
+			`<param-name>contextConfigLocation</param-name>`
+			`<param-value>/WEB-INF/spring-mvc-demo-servlet.xml</param-value>`
+		`</init-param>`
+		`<load-on-startup>1</load-on-startup>`
+	 `</servlet>`
+  - Servlet Mapping. Map the URL for which this DispatcherServlet can process data.
+         `<servlet-mapping>`
+		`<servlet-name>dispatcher</servlet-name>`
+		`<url-pattern>/</url-pattern>`
+	`</servlet-mapping>`
+
+    
+
+
+
+
+
+
 ##Flow in Spring MVC
 1. DispatcherServler(DS) receives Http Request.
 2. DS finds right controller for processing the request
