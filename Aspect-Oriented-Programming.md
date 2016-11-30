@@ -83,6 +83,8 @@ Most powerful & useful one. This advise surrounds the join point method. You can
 ### @AfterThrowing
 This will be executed after throwing exception
 
+After returning advice runs when a matched method execution returns normally. It is declared using the @AfterReturning annotation:
+
 ## Complete doc of Point Cut ( criteria )can be found here 
 http://docs.spring.io/spring/docs/current/spring-framework-reference/html/aop.html
 
