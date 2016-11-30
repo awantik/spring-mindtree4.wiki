@@ -55,7 +55,7 @@ Classes of Cross-cutting concerns such as transaction management etc.
 Specific point in the application such as method execution, exception handling etc.
 
 ### Advice
-Actions taken at a particular join point.
+Actions taken at a particular join point. The Logging/Tx/Security code that needs to execute.
 
 ### Pointcut
 Criteria if matched, Advice is executed at join point
@@ -80,3 +80,5 @@ These advises executes after the execution of join point methods
 ### @Around
 Most powerful & useful one. This advise surrounds the join point method. You can have a piece of code getting executed before join point function & a piece of code getting executed after.
 
+## Complete doc of Point Cut ( criteria )can be found here 
+http://docs.spring.io/spring/docs/current/spring-framework-reference/html/aop.html
