@@ -82,3 +82,10 @@ Most powerful & useful one. This advise surrounds the join point method. You can
 
 ## Complete doc of Point Cut ( criteria )can be found here 
 http://docs.spring.io/spring/docs/current/spring-framework-reference/html/aop.html
+
+
+## How to add AOP to current Project ?
+* Add dependencies
+* Decide the aspect classes
+* Define the Point cuts (criteria)
+* Define the Advice
