@@ -1,0 +1,1 @@
+1. How to have parameter based bean functions ?
