@@ -80,6 +80,9 @@ These advises executes after the execution of join point methods
 ### @Around
 Most powerful & useful one. This advise surrounds the join point method. You can have a piece of code getting executed before join point function & a piece of code getting executed after.
 
+### @AfterThrowing
+This will be executed after throwing exception
+
 ## Complete doc of Point Cut ( criteria )can be found here 
 http://docs.spring.io/spring/docs/current/spring-framework-reference/html/aop.html
 
